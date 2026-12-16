@@ -1,0 +1,6 @@
+{
+  "name": "ScriviFoto",
+  "description": "App semplice e veloce per scrivere e personalizzare testo sulle tue foto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
