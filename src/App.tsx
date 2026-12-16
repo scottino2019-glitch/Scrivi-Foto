@@ -348,8 +348,8 @@ export default function App() {
         </div>
 
         {/* Workspace Grid: Photo Canvas Left, Inspector Right */}
-        <div className="flex flex-col lg:flex-row items-stretch gap-6">
-          <div className="flex-1 flex flex-col gap-4 min-w-0">
+        <div className="flex flex-col lg:flex-row items-stretch gap-6 min-w-0">
+          <div className="flex-1 flex flex-col gap-4 min-w-0 max-w-full">
             <PhotoCanvas
               imageSrc={imageSrc}
               imageAlt={imageTitle}
@@ -365,8 +365,8 @@ export default function App() {
             />
 
             {/* Quick Photo Bar: Upload Your Own + Sample Gallery */}
-            <div className="bg-white border border-zinc-200 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-4">
-              <div className="flex flex-wrap items-center gap-3">
+            <div className="bg-white border border-zinc-200 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3 w-full min-w-0">
+              <div className="flex flex-wrap items-center gap-3 min-w-0 w-full">
                 <button
                   type="button"
                   onClick={() => fileInputRef.current?.click()}
@@ -376,12 +376,12 @@ export default function App() {
                   <span>Scegli dal dispositivo</span>
                 </button>
 
-                <span className="text-xs text-zinc-400 hidden sm:inline" aria-hidden="true">
+                <span className="text-xs text-zinc-300 hidden sm:inline" aria-hidden="true">
                   |
                 </span>
 
-                <div className="flex items-center gap-2.5 overflow-x-auto">
-                  <span className="text-xs font-medium text-zinc-500 whitespace-nowrap">
+                <div className="flex flex-wrap items-center gap-2 min-w-0 max-w-full">
+                  <span className="text-xs font-medium text-zinc-500 whitespace-nowrap mr-0.5">
                     Foto di esempio:
                   </span>
                   {SAMPLE_PHOTOS.map((sample) => {
